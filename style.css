@@ -1,0 +1,28 @@
+:root{
+    --transformvalue:0%;
+}
+body{
+    background-color: rgb(20, 20, 20);
+    color: white;
+    position: relative;
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+}
+#container{
+    left: 50%;
+    top: 20%;
+    position: absolute;
+    display: flex;
+    gap: 1rem;
+    transform: translate(0%,var(--transformvalue));
+}
+.obj{
+    user-select: none;
+    height: 20rem;
+    width: 10rem;
+    background-color: rgb(30, 30, 30);
+    object-fit: cover;
+    z-index: -2;
+    object-position: 100% 50%;
+}
